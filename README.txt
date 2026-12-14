@@ -1,0 +1,1 @@
+Open index.html after extracting the ZIP. Keep all files together. To publish, upload all files to the root of your GitHub Pages repository. Each research project has its own HTML file; style.css controls the shared design. Edit text in the HTML files to update the website. The CV and contact details are public when published.
